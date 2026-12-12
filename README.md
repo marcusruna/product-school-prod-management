@@ -10,23 +10,23 @@ This is a **template repo**. Click **Use this template → Create a new reposito
 
 | # | Deliverable | Module | Status | File |
 |---|---|---|---|---|
-| 1 | **Strategic Discovery Map** (groundwork) | M1 | ☐ | `01-product-thinking/strategic-map.md` |
-| 1 | **Problem Hook & Value Proposition** (+ hypothesis) | M1 | ☐ | `01-product-thinking/problem-hook.md` |
-| 2 | **AI Synthesis** — Product Health & Insights Summary | M2 | ☐ | `02-discovery/ai-synthesis.md` |
-| 2 | **Competitive Analysis & Journey Map** | M2 | ☐ | `02-discovery/competitive-and-journey.md` |
-| 3 | **Hypothesis & Success Metrics** | M3 | ☐ | `03-analytics/hypothesis-and-metrics.md` |
-| 4 | **Roadmap, PRD & Prototype** | M4 | ☐ | `04-roadmap/roadmap-prd-prototype.md` |
-| 4 | **PRD & Prototype Sprint** | M4 | ☐ | `04-roadmap/prd-and-prototype.md` |
-| 5 | **Experimentation Plan** | M5 | ☐ | `05-experimentation/experimentation-plan.md` |
-| 6 | **GTM Strategy & Success Dashboard** | M6 | ☐ | `06-launch/gtm-and-dashboard.md` |
+| 1 | **Strategic Discovery Map** (groundwork) | M1 | ✅ | `01-product-thinking/strategic-map.md` |
+| 1 | **Problem Hook & Value Proposition** (+ hypothesis) | M1 | ✅ | `01-product-thinking/problem-hook.md` |
+| 2 | **AI Synthesis** — Product Health & Insights Summary | M2 | ✅ | `02-discovery/ai-synthesis.md` |
+| 2 | **Competitive Analysis & Journey Map** | M2 | ✅ | `02-discovery/competitive-and-journey.md` |
+| 3 | **Hypothesis & Success Metrics** | M3 | ✅ | `03-analytics/hypothesis-and-metrics.md` |
+| 4 | **Roadmap, PRD & Prototype** | M4 | ✅ | `04-roadmap/roadmap-prd-prototype.md` |
+| 4 | **PRD & Prototype Sprint** | M4 | ✅ | `04-roadmap/prd-and-prototype.md` |
+| 5 | **Experimentation Plan** | M5 | ✅ | `05-experimentation/experimentation-plan.md` |
+| 6 | **GTM Strategy & Success Dashboard** | M6 | ✅ | `06-launch/gtm-and-dashboard.md` |
 | 6 | **Individual Insights** (reflection) | M6 | ☐ | `06-launch/individual-insights.md` |
-| ★ | **Final Project Presentation** (the deck you submit) | M6 | ☐ | `06-launch/final-presentation.md` |
+| ★ | **Final Project Presentation** (the deck you submit) | M6 | ✅ | `06-launch/final-presentation.md` |
 
 ## The project in one sentence
 
-_What is your product concept, who is it for, and what's the single bet you're making?_
+**StreamLine Spotlight** is a fixed, editor-picked rail of 8 to 10 titles at the top of the home screen. It's for long-tenured "Wanderer" subscribers who scroll through 15,000 titles and leave without watching, and the bet is that a short, human-curated list they trust will turn browsing back into 30+ minute viewing sessions and reduce churn.
 
-___
+📽️ **[View the case study](https://marcusruna.com/streamline/)** · **[Final deck](https://marcusruna.com/streamline/deck.html)** · **[Live prototype](https://marcusruna.com/spotlight/)**
 
 ## How to submit
 
